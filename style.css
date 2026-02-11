@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #525252;
+}
+
+h1 {
+    color: #ff5100;
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.9);
+    max-width: 320px;
+    width: 100%;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 20px;
+}
+
+button {
+    border: none;
+    outline: none;
+    background: #333;
+    padding: 20px;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #4b4b4b;
+}
+
+button:active {
+    background: #000;
+}
+
+#display {
+    width: 100%;
+    height: 120px;
+    font-size: 28px;
+    text-align: right;
+    padding: 10px;
+    background-color: #333;
+    color: #fff;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    resize: none;
+    overflow-y: auto;
+    
+    /* Esconder barra de rolagem */
+    scrollbar-width: none;        /* Firefox */
+}
+
+#display::-webkit-scrollbar {
+    display: none;                /* Chrome, Edge, Safari */
+}
+
+/* Botão Clear (C) */
+.btn-clear {
+    background-color: #d32f2f;
+    color: #ffffff;
+}
+
+.btn-clear:hover {
+    background-color: #b71c1c;
+}
+
+/* Botão Delete (DEL) */
+.btn-delete {
+    background-color: #ff9100;
+}
+
+.btn-delete:hover {
+    background-color: #db6a00;
+}
+
+/* Botão Igual (=) */
+.btn-equal {
+    background-color: rgb(255, 102, 0);
+}
+
+.btn-equal:hover {
+    background-color: rgb(180, 72, 0);
+}
